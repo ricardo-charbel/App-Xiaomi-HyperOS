@@ -1,0 +1,44 @@
+# Referencias
+- Android Developers. (s. f.). *Platform architecture*. Google.
+- Xiaomi. (s. f.). *Xiaomi HyperOS*.
+- Silberschatz, A., Galvin, P. B., y Gagne, G. (2018). *Operating system concepts* (10.ª ed.). Wiley.
+- Tanenbaum, A. S., y Bos, H. (2015). *Modern operating systems* (4.ª ed.). Pearson.
+- Yicai Global. (2023, 8 de diciembre). *China's Xiaomi unveils key features of HyperOS architecture*.
+- Android Developers. (s. f.). *Memory management*. Google
+- Android Developers. (s. f.). *Overview of memory management*. Google. 
+- Android Open Source Project. (s. f.). *File-based encryption*. Google.
+- NextPit. (s. f.). *This hidden HyperOS feature increases your Xiaomi smartphone's RAM*.
+- TuttoAndroid. (2023, 23 de octubre). *Xiaomi, architettura HyperOS ufficiale*.
+- Android Developers. (2024). Kotlin coroutines on Android. Google Developers.
+- Android Developers. (s. f.). *Descripción general de los procesos y subprocesos*. Google.
+- Android Open Source Project. (s. f.). *Daemon de optimización de poca memoria*. Google.
+- Android Open Source Project. (s. f.). *API de Performance Hint*. Google.
+- Android Developers. (s. f.). *Processes and app lifecycle*.
+- Android Developers. (s. f.). *Overview of memory management*. Google.
+- Xiaomi Community. (2023). *Xiaomi HyperOS Architecture and Vela Engine Overview*.
+- Microsoft Corporation. (2023). *Overview of NTFS*. Microsoft Learn.
+- Dark Reading. (2021, 18 de agosto). CISA releases guidance for ransomware -defense & response.
+- Mundo Xiaomi. (2026). Los mejores antivirus gratis para tu móvil Xiaomi de 2026.
+- Huawei Central. (s. f.). HyperOS 2.0 to raise security standards with “Enhanced Protection” tool.
+- Hipertextual. (s. f.). Antivirus de Xiaomi: escaneo de seguridad.
+- Google. (s. f.). Malware. Google Play Protect, Google for Developers.
+- F5. (s. f.). Malware. F5 Glossary.
+- BleepingComputer. (s. f.-a). Anatsa Android malware downloaded 150,000 times via Google Play.
+- Croma Unboxed. (s. f.). How to turn off ads on your Xiaomi, Redmi, Poco phones running HyperOS.
+- Cybersecurity and Infrastructure Security Agency. (2023). #StopRansomware guide.
+- Google. (s. f.-a). *Cómo cambiar los permisos de una app en un teléfono Android*. Ayuda de Android.
+- Google. (s. f.-b). *Cómo usar Google Play Protect para mantener tus apps seguras y tus datos privados*. Ayuda de Google Play.
+- Google. (s. f.-c). *Activar la verificación en dos pasos*. Ayuda de Cuenta de Google.
+- National Institute of Standards and Technology. (s. f.). *Frequently asked questions: Cybersecurity Framework*.
+- Xiaomi. (s. f.-a). *How to manage the permissions for applications on the Xiaomi 14T?*
+- Xiaomi. (s. f.-b). *What is the encryption protocol for routers?*
+- Xiaomi Security Center. (s. f.). *Security updates for smartphones & tablets*
+- Elliott, J. (2025, 2 de octubre). What is the 3-2-1 backup rule, and how does it work in the cloud? CO— by U.S. Chamber of Commerce.
+- Android Developers. (2026, 26 de febrero). Back up user data with Auto Backup. Google.
+- Swanson, M., Bowen, P., Phillips, A., Gallup, D., & Lynes, D. (2010). Contingency planning guide for federal information systems (NIST Special Publication 800-34 Rev. 1). National Institute of Standards and Technology.
+- Xiaomi. (s. f.-a). How can I back up items? Xiaomi Support.
+- Xiaomi. (s. f.-b). How to back up the data of the Xiaomi 14T? Xiaomi Support.
+- Xiaomi. (s. f.-c). How to use Find device feature of Xiaomi Cloud? Xiaomi Support.
+- Android Open Source Project. (s. f.). *Low memory killer daemon*.
+- Xiaomi. (s. f.-a). *Introducción al almacenamiento del teléfono / RAM y preguntas frecuentes*. Xiaomi Support.
+- Xiaomi. (s. f.-b). *Introducción a la extensión de memoria*. Xiaomi Support.

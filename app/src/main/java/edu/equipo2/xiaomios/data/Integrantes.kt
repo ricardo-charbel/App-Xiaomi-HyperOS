@@ -12,7 +12,7 @@ data class Integrante(
 )
 
 val Integrantes = listOf<Integrante>(
-    Integrante("Gerardo Alberto", "Bautista", "Hernández", "2062418", "ITS", "integrantes/int_gerardo.png", 0.0f),
+    Integrante("Gerardo Alberto", "Bautista", "Hernández", "2062418", "ITS", "integrantes/int_gerardo.png", 0.9f),
     Integrante("Oscar Ernesto", "Bustos", "Mercado", "2117393", "IAS", "integrantes/int_oscar.png", 1.0f),
     Integrante("Karla Sarahí", "Chávez", "Tamez", "2169086", "IAS", "integrantes/int_karla.png", 0.9f),
     Integrante("Diego Armando", "Esparza", "Flores", "1908457", "ITS", "integrantes/int_diego.png", 0.9f),
